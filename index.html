@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love</title>
+    <!-- เปลี่ยนจากฟอนต์ Kanit เป็น Sarabun สำหรับภาษาไทย -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= ใส่เพลงตรงนี้ ================= -->
+    <audio id="bg-music" loop>
+        <source src="foryou.mp3" type="audio/mpeg">
+    </audio>
+
+    <canvas id="fireworks-canvas"></canvas>
+    <div id="stars-bg"></div>
+    <div id="hearts-bg"></div>
+
+    <!-- ================= หน้าที่ 1 : หน้าเริ่มเพลง ================= -->
+    <section id="page1" class="page active">
+        <button id="start-music-btn" onclick="startMusic()">
+            ▶ </button>
+        <div id="tap-to-continue" style="display: none;" onclick="goToPage2()">
+            แตะหน้าจอเพื่อไปต่อ
+        </div>
+    </section>
+
+    <!-- ================= หน้าที่ 2 : เค้กวันเกิด ================= -->
+    <section id="page2" class="page">
+        <div id="greeting">Happy Birthday My Love</div>
+        <div id="scene">
+            <div id="candle"><div id="flame"></div></div>
+            <div id="drop"></div>
+            
+            <div id="cake-container">
+                <div id="cream-wrapper">
+                    <div id="cream-top"></div>
+                    <svg viewBox="0 0 180 50" preserveAspectRatio="none" id="cream-drips">
+                        <path d="M 0 0 L 180 0 L 180 12 C 170 12, 168 28, 155 28 C 142 28, 140 10, 125 10 C 110 10, 106 35, 90 35 C 76 35, 72 15, 60 15 C 48 15, 44 28, 32 28 C 22 28, 18 12, 0 12 Z" fill="#fff9c4" />
+                    </svg>
+                </div>
+                
+                <div id="layer1" class="cake-layer"></div>
+                <div id="layer2" class="cake-layer"></div>
+                <div id="layer3" class="cake-layer"></div>
+            </div>
+            
+            <div id="plate"></div>
+        </div>
+        <button id="next-btn" onclick="goToPage3()">กดสิจ๊ะะ👆</button>
+    </section>
+
+    <!-- ================= หน้าที่ 3 : การ์ดขอบทองและรูปโพลารอยด์ ================= -->
+    <section id="page3" class="page">
+        <div class="gold-card">
+            <h1 class="card-header">Happy Birthday My Love</h1>
+            
+            <div class="polaroid-container">
+                <div class="polaroid p1">
+                    <img src="my.webp" alt="Photo 1">
+                </div>
+                <div class="polaroid p2">
+                    <img src="lo.jpg" alt="Photo 2">
+                </div>
+                <div class="polaroid p3">
+                    <img src="ve.webp" alt="Photo 3">
+                </div>
+            </div>
+            
+            <div class="message-box">
+                <p class="message-text">
+
+
+                Happy Birthday naka 💖
+                ผมขอให้ปีนี้เป็นปีที่พี่มีความสุขมากๆ
+                ไม่ว่าพี่จะเจอเรื่องร้ายหรืออะไรที่แย่ๆ
+                ผมขอให้พี่อย่าคิดมากและผ่านมันไปให้ได้ทุกอย่างเลย
+                แล้วก็ถึงปีนี้ผมจะไม่ได้มีอะไรให้มากมาย แต่ผมก็ตั้งใจทำสุดหัวใจเลยนะ 
+                ขอให้พี่มีความสุขมากๆในทุกๆวัน ผมก็จะคอยอยู่กับพี่แบบนี้ 
+                เป็นกำลังใจให้เวลาเหนื่อยหรือทุกข์ใจอะไรก็มาเล่าให้ฟังได้นะครับ 
+                พร้อมจะเป็นตัวระบายอารมณ์ให้พี่เสมอ รวมถึงเรื่องทุกๆเรื่องเลยนะครับ 
+                Happy Birthday ครับ รักพี่มากๆ เลยนะครับ แล้วก็รักมากขึ้นทุกวันเลย
+                ใช้ชีวิตให้มีความสุขครับ ผมพร้อมซัพพอร์ตพี่เสมอ จุ๊บๆๆ😘
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
